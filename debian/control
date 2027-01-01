@@ -9,8 +9,8 @@ Homepage: https://github.com/elementary/screenshot
 Package: io.elementary.screenshot
 Architecture: any
 Depends: flatpak, ${misc:Depends}
-Breaks: screenshot-tool
-Replaces: screenshot-tool
+Breaks: screenshot-tool (<< 6.0.1~)
+Replaces: screenshot-tool (<< 6.0.1~)
 Description: Screenshot utility
  A simple program screenshot utility for elementary OS.
 
